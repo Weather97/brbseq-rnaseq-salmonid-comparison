@@ -1,0 +1,52 @@
+nohup: ignoring input
+Wed Oct 21 02:12:33 PM CST 2026: Starting SCR1
+	STAR-avx2 --runMode alignReads --runThreadN 16 --genomeDir star_index_ncbi --readFilesIn trimmomatic_output_corrected/SCR1_R1_paired.fastq.gz trimmomatic_output_corrected/SCR1_R2_paired.fastq.gz --readFilesCommand zcat --outFileNamePrefix star_output_ncbi_corrected/SCR1/ --outSAMtype BAM SortedByCoordinate --outBAMsortingThreadN 8 --limitBAMsortRAM 16000000000 --outFilterMultimapNmax 10 --outSAMattributes NH HI AS nM --quantMode GeneCounts
+	STAR version: 2.7.11b   compiled: 2025-11-14T12:06:42+0000 :/opt/conda/conda-bld/star_1763121846936/work/source
+Oct 21 14:12:33 ..... started STAR run
+Oct 21 14:12:33 ..... loading genome
+Oct 21 14:12:46 ..... started mapping
+Oct 21 14:15:59 ..... finished mapping
+Oct 21 14:16:02 ..... started sorting BAM
+Oct 21 14:16:15 ..... finished successfully
+Wed Oct 21 02:16:19 PM CST 2026: Finished SCR1
+Wed Oct 21 02:16:19 PM CST 2026: Starting SCR2
+	STAR-avx2 --runMode alignReads --runThreadN 16 --genomeDir star_index_ncbi --readFilesIn trimmomatic_output_corrected/SCR2_R1_paired.fastq.gz trimmomatic_output_corrected/SCR2_R2_paired.fastq.gz --readFilesCommand zcat --outFileNamePrefix star_output_ncbi_corrected/SCR2/ --outSAMtype BAM SortedByCoordinate --outBAMsortingThreadN 8 --limitBAMsortRAM 16000000000 --outFilterMultimapNmax 10 --outSAMattributes NH HI AS nM --quantMode GeneCounts
+	STAR version: 2.7.11b   compiled: 2025-11-14T12:06:42+0000 :/opt/conda/conda-bld/star_1763121846936/work/source
+Oct 21 14:16:19 ..... started STAR run
+Oct 21 14:16:19 ..... loading genome
+Oct 21 14:16:55 ..... started mapping
+Oct 21 14:20:34 ..... finished mapping
+Oct 21 14:20:37 ..... started sorting BAM
+Oct 21 14:20:52 ..... finished successfully
+Wed Oct 21 02:20:56 PM CST 2026: Finished SCR2
+Wed Oct 21 02:20:56 PM CST 2026: Starting SCR3
+	STAR-avx2 --runMode alignReads --runThreadN 16 --genomeDir star_index_ncbi --readFilesIn trimmomatic_output_corrected/SCR3_R1_paired.fastq.gz trimmomatic_output_corrected/SCR3_R2_paired.fastq.gz --readFilesCommand zcat --outFileNamePrefix star_output_ncbi_corrected/SCR3/ --outSAMtype BAM SortedByCoordinate --outBAMsortingThreadN 8 --limitBAMsortRAM 16000000000 --outFilterMultimapNmax 10 --outSAMattributes NH HI AS nM --quantMode GeneCounts
+	STAR version: 2.7.11b   compiled: 2025-11-14T12:06:42+0000 :/opt/conda/conda-bld/star_1763121846936/work/source
+Oct 21 14:20:56 ..... started STAR run
+Oct 21 14:20:56 ..... loading genome
+Oct 21 14:21:33 ..... started mapping
+Oct 21 14:24:54 ..... finished mapping
+Oct 21 14:24:57 ..... started sorting BAM
+Oct 21 14:25:11 ..... finished successfully
+Wed Oct 21 02:25:15 PM CST 2026: Finished SCR3
+Wed Oct 21 02:25:15 PM CST 2026: Starting SCR4
+	STAR-avx2 --runMode alignReads --runThreadN 16 --genomeDir star_index_ncbi --readFilesIn trimmomatic_output_corrected/SCR4_R1_paired.fastq.gz trimmomatic_output_corrected/SCR4_R2_paired.fastq.gz --readFilesCommand zcat --outFileNamePrefix star_output_ncbi_corrected/SCR4/ --outSAMtype BAM SortedByCoordinate --outBAMsortingThreadN 8 --limitBAMsortRAM 16000000000 --outFilterMultimapNmax 10 --outSAMattributes NH HI AS nM --quantMode GeneCounts
+	STAR version: 2.7.11b   compiled: 2025-11-14T12:06:42+0000 :/opt/conda/conda-bld/star_1763121846936/work/source
+Oct 21 14:25:15 ..... started STAR run
+Oct 21 14:25:15 ..... loading genome
+Oct 21 14:25:33 ..... started mapping
+Oct 21 14:29:02 ..... finished mapping
+Oct 21 14:29:06 ..... started sorting BAM
+Oct 21 14:29:21 ..... finished successfully
+Wed Oct 21 02:29:25 PM CST 2026: Finished SCR4
+Wed Oct 21 02:29:25 PM CST 2026: Starting SCR5
+	STAR-avx2 --runMode alignReads --runThreadN 16 --genomeDir star_index_ncbi --readFilesIn trimmomatic_output_corrected/SCR5_R1_paired.fastq.gz trimmomatic_output_corrected/SCR5_R2_paired.fastq.gz --readFilesCommand zcat --outFileNamePrefix star_output_ncbi_corrected/SCR5/ --outSAMtype BAM SortedByCoordinate --outBAMsortingThreadN 8 --limitBAMsortRAM 16000000000 --outFilterMultimapNmax 10 --outSAMattributes NH HI AS nM --quantMode GeneCounts
+	STAR version: 2.7.11b   compiled: 2025-11-14T12:06:42+0000 :/opt/conda/conda-bld/star_1763121846936/work/source
+Oct 21 14:29:25 ..... started STAR run
+Oct 21 14:29:25 ..... loading genome
+Oct 21 14:29:38 ..... started mapping
+Oct 21 14:33:03 ..... finished mapping
+Oct 21 14:33:07 ..... started sorting BAM
+Oct 21 14:33:20 ..... finished successfully
+Wed Oct 21 02:33:24 PM CST 2026: Finished SCR5
+All 5 samples aligned successfully.

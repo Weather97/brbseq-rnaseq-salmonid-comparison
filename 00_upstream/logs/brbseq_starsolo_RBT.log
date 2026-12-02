@@ -1,0 +1,11 @@
+nohup: ignoring input
+	STAR-avx2 --runMode alignReads --runThreadN 16 --outBAMsortingThreadN 16 --genomeDir star_index_ncbi --readFilesIn 01_inputs/01a_fastq/RT_ELS_6ppdq_S3_R2_001.fastq.gz 01_inputs/01a_fastq/RT_ELS_6ppdq_S3_R1_001.fastq.gz --readFilesCommand zcat --outFileNamePrefix 04_intermediate/04c_alignment_ncbi/MQ_UDI_3/ --outSAMtype BAM SortedByCoordinate --outSAMunmapped Within --outSAMmapqUnique 60 --outSAMattributes NH HI nM AS CR UR CB UB GX GN sS sQ sM --outFilterMultimapNmax 10 --quantMode GeneCounts --soloType CB_UMI_Simple --soloCBwhitelist 04_intermediate/04b_barcode_umi/whitelists/MQ_UDI_3_barcodes.txt --soloCBstart 1 --soloCBlen 14 --soloUMIstart 15 --soloUMIlen 14 --soloBarcodeReadLength 0 --soloStrand Forward --soloFeatures Gene --soloUMIdedup NoDedup 1MM_Directional --soloMultiMappers Unique --soloCellFilter None
+	STAR version: 2.7.11b   compiled: 2025-11-14T12:06:42+0000 :/opt/conda/conda-bld/star_1763121846936/work/source
+Oct 02 13:18:19 ..... started STAR run
+Oct 02 13:18:19 ..... loading genome
+Oct 02 13:18:32 ..... started mapping
+Oct 02 13:22:53 ..... finished mapping
+Oct 02 13:22:56 ..... started Solo counting
+Oct 02 13:24:57 ..... finished Solo counting
+Oct 02 13:24:57 ..... started sorting BAM
+Oct 02 13:26:00 ..... finished successfully

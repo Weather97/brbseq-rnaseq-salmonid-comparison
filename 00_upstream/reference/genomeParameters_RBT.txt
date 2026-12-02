@@ -1,0 +1,19 @@
+### STAR-avx2   --runMode genomeGenerate      --runThreadN 16   --genomeDir ../star_index_ncbi   --genomeFastaFiles GCF_013265735.2_USDA_OmykA_1.1_genomic.fna      --limitGenomeGenerateRAM 64000000000   --outFileNamePrefix ../star_index_ncbi/build_   --sjdbGTFfile RBT_genomic.gtf   --sjdbOverhang 99
+### GstrandBit 32
+versionGenome	2.7.4a
+genomeType	Full
+genomeFastaFiles	GCF_013265735.2_USDA_OmykA_1.1_genomic.fna 
+genomeSAindexNbases	14
+genomeChrBinNbits	18
+genomeSAsparseD	1
+genomeTransformType	None
+genomeTransformVCF	-
+sjdbOverhang	99
+sjdbFileChrStartEnd	- 
+sjdbGTFfile	RBT_genomic.gtf
+sjdbGTFchrPrefix	-
+sjdbGTFfeatureExon	exon
+sjdbGTFtagExonParentTranscript	transcript_id
+sjdbGTFtagExonParentGene	gene_id
+sjdbInsertSave	Basic
+genomeFileSizes	2565089960 20034043684

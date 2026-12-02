@@ -1,0 +1,19 @@
+### STAR-avx2   --runMode genomeGenerate      --runThreadN 16   --genomeDir star_index_ncbi   --genomeFastaFiles GCF_016432855.1_SaNama_1.0_genomic.fna      --limitGenomeGenerateRAM 64000000000   --outFileNamePrefix star_index_ncbi/build_   --sjdbGTFfile GCF_016432855.1_SaNama_1.0_genomic.gtf   --sjdbOverhang 99
+### GstrandBit 32
+versionGenome	2.7.4a
+genomeType	Full
+genomeFastaFiles	GCF_016432855.1_SaNama_1.0_genomic.fna 
+genomeSAindexNbases	14
+genomeChrBinNbits	18
+genomeSAsparseD	1
+genomeTransformType	None
+genomeTransformVCF	-
+sjdbOverhang	99
+sjdbFileChrStartEnd	- 
+sjdbGTFfile	GCF_016432855.1_SaNama_1.0_genomic.gtf
+sjdbGTFchrPrefix	-
+sjdbGTFfeatureExon	exon
+sjdbGTFtagExonParentTranscript	transcript_id
+sjdbGTFtagExonParentGene	gene_id
+sjdbInsertSave	Basic
+genomeFileSizes	3227528276 19965447665

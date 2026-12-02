@@ -1,0 +1,5 @@
+species,unique_to,genes,too_few_counts,same_direction,opposite_direction,median_bmc_ug_per_L,pct_too_few,pct_same,pct_opposite,pct_same_of_measurable,shared_genes,shared_median_bmc_rnaseq,shared_median_bmc_brbseq
+Lake trout,BRB-seq,450,143,289,18,1.3483361576053823,32,64,4,94,1518,1.2993210658497842,1.3281594363281335
+Lake trout,RNA-seq,3129,872,2053,204,1.7294024470955085,28,66,7,91,1518,1.2993210658497842,1.3281594363281335
+Rainbow trout,BRB-seq,6,0,6,0,0.11801004465144749,0,100,0,100,26,0.10638802575207168,0.1220667862110894
+Rainbow trout,RNA-seq,59,11,46,2,0.23982892399315736,19,78,3,96,26,0.10638802575207168,0.1220667862110894

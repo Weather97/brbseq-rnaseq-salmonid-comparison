@@ -1,0 +1,13 @@
+species,chemical,platform,tpod,n_genes,estimate
+Lake trout,6PPD-quinone,BRB-seq,p10,1968,0.5823397297569908
+Lake trout,6PPD-quinone,BRB-seq,median20,1968,0.3016821589555677
+Lake trout,6PPD-quinone,BRB-seq,first_peak,1968,1.287643253725039
+Lake trout,6PPD-quinone,RNA-seq,p10,4647,0.7327337614488261
+Lake trout,6PPD-quinone,RNA-seq,median20,4647,0.36460707059359443
+Lake trout,6PPD-quinone,RNA-seq,first_peak,4647,1.4147943047476943
+Rainbow trout,B[a]P,BRB-seq,p10,32,0.05134499332336352
+Rainbow trout,B[a]P,BRB-seq,median20,32,0.05721431478224116
+Rainbow trout,B[a]P,BRB-seq,first_peak,32,0.06470637699496018
+Rainbow trout,B[a]P,RNA-seq,p10,85,0.05041413922635987
+Rainbow trout,B[a]P,RNA-seq,median20,85,0.05090135668655006
+Rainbow trout,B[a]P,RNA-seq,first_peak,85,0.16794129119350387

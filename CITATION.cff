@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "Code for: Comparative evaluation of highly multiplexed 3′ RNA sequencing and conventional RNA-seq for quantitative hazard assessment in two salmonid species"
+type: software
+license: MIT
+repository-code: "https://github.com/Weather97/brbseq-rnaseq-salmonid-comparison"
+date-released: "2026-12-02"
+authors:
+  - family-names: da Silva
+    given-names: Francisco
+  - family-names: Alcaraz
+    given-names: Alper James
+  - family-names: Lin
+    given-names: Junyi
+  - family-names: Roberts
+    given-names: Catherine
+  - family-names: Borsa
+    given-names: Julie
+  - family-names: Hecker
+    given-names: Markus
+preferred-citation:
+  type: article
+  title: "Comparative evaluation of highly multiplexed 3′ RNA sequencing and conventional RNA-seq for quantitative hazard assessment in two salmonid species"
+  journal: "ACS ES&T Toxicology"
+  authors:
+    - family-names: da Silva
+      given-names: Francisco
+    - family-names: Alcaraz
+      given-names: Alper James
+    - family-names: Lin
+      given-names: Junyi
+    - family-names: Roberts
+      given-names: Catherine
+    - family-names: Borsa
+      given-names: Julie
+    - family-names: Hecker
+      given-names: Markus

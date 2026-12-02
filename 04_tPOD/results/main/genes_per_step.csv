@@ -1,0 +1,25 @@
+species,chemical,platform,step,genes
+Lake trout,6PPD-quinone,RNA-seq,genes_in_annotation,46361
+Lake trout,6PPD-quinone,RNA-seq,expressed,22095
+Lake trout,6PPD-quinone,RNA-seq,pass_prefilter,5057
+Lake trout,6PPD-quinone,RNA-seq,fitted,5057
+Lake trout,6PPD-quinone,RNA-seq,pass_hitcall,4647
+Lake trout,6PPD-quinone,RNA-seq,genes_with_bmc,4647
+Lake trout,6PPD-quinone,BRB-seq,genes_in_annotation,46361
+Lake trout,6PPD-quinone,BRB-seq,expressed,21508
+Lake trout,6PPD-quinone,BRB-seq,pass_prefilter,2021
+Lake trout,6PPD-quinone,BRB-seq,fitted,2021
+Lake trout,6PPD-quinone,BRB-seq,pass_hitcall,1968
+Lake trout,6PPD-quinone,BRB-seq,genes_with_bmc,1968
+Rainbow trout,B[a]P,RNA-seq,genes_in_annotation,70131
+Rainbow trout,B[a]P,RNA-seq,expressed,23935
+Rainbow trout,B[a]P,RNA-seq,pass_prefilter,95
+Rainbow trout,B[a]P,RNA-seq,fitted,95
+Rainbow trout,B[a]P,RNA-seq,pass_hitcall,94
+Rainbow trout,B[a]P,RNA-seq,genes_with_bmc,85
+Rainbow trout,B[a]P,BRB-seq,genes_in_annotation,70131
+Rainbow trout,B[a]P,BRB-seq,expressed,25971
+Rainbow trout,B[a]P,BRB-seq,pass_prefilter,32
+Rainbow trout,B[a]P,BRB-seq,fitted,32
+Rainbow trout,B[a]P,BRB-seq,pass_hitcall,32
+Rainbow trout,B[a]P,BRB-seq,genes_with_bmc,32

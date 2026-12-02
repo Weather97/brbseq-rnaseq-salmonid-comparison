@@ -1,0 +1,13 @@
+gene,maxabs,category,species
+cyp1a3,4.748114603002019,Shared,Rainbow trout
+cyp1b1,2.188292822663944,Shared,Rainbow trout
+nqo1,1.370661151408756,Shared,Rainbow trout
+abcb5,1.5832220428512531,RNA-seq only,Rainbow trout
+ccl27a,1.119498416266224,RNA-seq only,Rainbow trout
+grhl3,0.9953703634350776,RNA-seq only,Rainbow trout
+il6,9.82111392311323,Shared,Lake trout
+il11a,8.821638662304649,Shared,Lake trout
+fosl1a,8.602763616317098,Shared,Lake trout
+htra4,3.478108177822007,RNA-seq only,Lake trout
+acp5a,3.34300123062131,RNA-seq only,Lake trout
+btr01,2.5955001851678814,RNA-seq only,Lake trout

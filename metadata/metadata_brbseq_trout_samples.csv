@@ -1,0 +1,49 @@
+biological_sample_ID,well,dataset_or_experiment,organism,treatment_identification,chemical,control_or_treatment_group,nominal_concentration,nominal_concentration_units,measured_concentration,measured_concentration_units,biological_replicate,technical_replicate,cell_line_life_stage_tissue_or_exposure_batch,exposure_duration
+49,7A,RBT-ELS_Benzo[a]pyrene,Rainbow trout,SCa,Benzo[a]pyrene,Solvent control (0.01% DMSO v/v),0,ug/L,NA,NA,1,NA,RBT-ELS,96 h
+50,7B,RBT-ELS_Benzo[a]pyrene,Rainbow trout,SCb,Benzo[a]pyrene,Solvent control (0.01% DMSO v/v),0,ug/L,NA,NA,2,NA,RBT-ELS,96 h
+51,7C,RBT-ELS_Benzo[a]pyrene,Rainbow trout,SCc,Benzo[a]pyrene,Solvent control (0.01% DMSO v/v),0,ug/L,NA,NA,3,NA,RBT-ELS,96 h
+52,7D,RBT-ELS_Benzo[a]pyrene,Rainbow trout,SCd,Benzo[a]pyrene,Solvent control (0.01% DMSO v/v),0,ug/L,NA,NA,4,NA,RBT-ELS,96 h
+53,7E,RBT-ELS_Benzo[a]pyrene,Rainbow trout,Sce,Benzo[a]pyrene,Solvent control (0.01% DMSO v/v),0,ug/L,NA,NA,5,NA,RBT-ELS,96 h
+54,7F,RBT-ELS_Benzo[a]pyrene,Rainbow trout,1a,Benzo[a]pyrene,Treatment,1,ug/L,0.064,ug/L,1,NA,RBT-ELS,96 h
+55,7G,RBT-ELS_Benzo[a]pyrene,Rainbow trout,1b,Benzo[a]pyrene,Treatment,1,ug/L,0.064,ug/L,2,NA,RBT-ELS,96 h
+56,7H,RBT-ELS_Benzo[a]pyrene,Rainbow trout,1c,Benzo[a]pyrene,Treatment,1,ug/L,0.064,ug/L,3,NA,RBT-ELS,96 h
+57,8A,RBT-ELS_Benzo[a]pyrene,Rainbow trout,1d,Benzo[a]pyrene,Treatment,1,ug/L,0.064,ug/L,4,NA,RBT-ELS,96 h
+58,8B,RBT-ELS_Benzo[a]pyrene,Rainbow trout,1e,Benzo[a]pyrene,Treatment,1,ug/L,0.064,ug/L,5,NA,RBT-ELS,96 h
+59,8C,RBT-ELS_Benzo[a]pyrene,Rainbow trout,3a,Benzo[a]pyrene,Treatment,3,ug/L,0.22,ug/L,1,NA,RBT-ELS,96 h
+60,8D,RBT-ELS_Benzo[a]pyrene,Rainbow trout,3b,Benzo[a]pyrene,Treatment,3,ug/L,0.22,ug/L,2,NA,RBT-ELS,96 h
+61,8E,RBT-ELS_Benzo[a]pyrene,Rainbow trout,3c,Benzo[a]pyrene,Treatment,3,ug/L,0.22,ug/L,3,NA,RBT-ELS,96 h
+62,8F,RBT-ELS_Benzo[a]pyrene,Rainbow trout,3d,Benzo[a]pyrene,Treatment,3,ug/L,0.22,ug/L,4,NA,RBT-ELS,96 h
+63,8G,RBT-ELS_Benzo[a]pyrene,Rainbow trout,9b,Benzo[a]pyrene,Treatment,9,ug/L,1,ug/L,2,NA,RBT-ELS,96 h
+64,8H,RBT-ELS_Benzo[a]pyrene,Rainbow trout,9c,Benzo[a]pyrene,Treatment,9,ug/L,1,ug/L,3,NA,RBT-ELS,96 h
+65,9A,RBT-ELS_Benzo[a]pyrene,Rainbow trout,9d,Benzo[a]pyrene,Treatment,9,ug/L,1,ug/L,4,NA,RBT-ELS,96 h
+66,9B,RBT-ELS_Benzo[a]pyrene,Rainbow trout,9e,Benzo[a]pyrene,Treatment,9,ug/L,1,ug/L,5,NA,RBT-ELS,96 h
+67,9C,RBT-ELS_Benzo[a]pyrene,Rainbow trout,27c,Benzo[a]pyrene,Treatment,27,ug/L,5.5,ug/L,3,NA,RBT-ELS,96 h
+68,9D,RBT-ELS_Benzo[a]pyrene,Rainbow trout,27d,Benzo[a]pyrene,Treatment,27,ug/L,5.5,ug/L,4,NA,RBT-ELS,96 h
+69,9E,RBT-ELS_Benzo[a]pyrene,Rainbow trout,27e,Benzo[a]pyrene,Treatment,27,ug/L,5.5,ug/L,5,NA,RBT-ELS,96 h
+70,9F,RBT-ELS_Benzo[a]pyrene,Rainbow trout,81a,Benzo[a]pyrene,Treatment,81,ug/L,17,ug/L,1,NA,RBT-ELS,96 h
+71,9G,RBT-ELS_Benzo[a]pyrene,Rainbow trout,81b,Benzo[a]pyrene,Treatment,81,ug/L,17,ug/L,2,NA,RBT-ELS,96 h
+72,9H,RBT-ELS_Benzo[a]pyrene,Rainbow trout,81c,Benzo[a]pyrene,Treatment,81,ug/L,17,ug/L,3,NA,RBT-ELS,96 h
+73,10A,LKT-ELS_6PPD-Q_96h,Lake trout,SC-(1),6PPD-Q,Solvent control (0.01% DMSO v/v),0,ug/L,0,ug/L,1,NA,LKT-ELS,96 h
+74,10B,LKT-ELS_6PPD-Q_96h,Lake trout,SC-(2),6PPD-Q,Solvent control (0.01% DMSO v/v),0,ug/L,0,ug/L,2,NA,LKT-ELS,96 h
+75,10C,LKT-ELS_6PPD-Q_96h,Lake trout,SC-(3),6PPD-Q,Solvent control (0.01% DMSO v/v),0,ug/L,0,ug/L,3,NA,LKT-ELS,96 h
+76,10D,LKT-ELS_6PPD-Q_96h,Lake trout,SC-(4),6PPD-Q,Solvent control (0.01% DMSO v/v),0,ug/L,0,ug/L,4,NA,LKT-ELS,96 h
+77,10E,LKT-ELS_6PPD-Q_96h,Lake trout,C2R1,6PPD-Q,Treatment,10,ug/L,7.6,ug/L,1,NA,LKT-ELS,96 h
+78,10F,LKT-ELS_6PPD-Q_96h,Lake trout,C2R2,6PPD-Q,Treatment,10,ug/L,7.6,ug/L,2,NA,LKT-ELS,96 h
+79,10G,LKT-ELS_6PPD-Q_96h,Lake trout,C2R3,6PPD-Q,Treatment,10,ug/L,7.6,ug/L,3,NA,LKT-ELS,96 h
+80,10H,LKT-ELS_6PPD-Q_96h,Lake trout,C2R4,6PPD-Q,Treatment,10,ug/L,7.6,ug/L,4,NA,LKT-ELS,96 h
+81,11A,LKT-ELS_6PPD-Q_96h,Lake trout,C3R2,6PPD-Q,Treatment,5,ug/L,3.4,ug/L,2,NA,LKT-ELS,96 h
+82,11B,LKT-ELS_6PPD-Q_96h,Lake trout,C3R3,6PPD-Q,Treatment,5,ug/L,3.4,ug/L,3,NA,LKT-ELS,96 h
+83,11C,LKT-ELS_6PPD-Q_96h,Lake trout,C3R4,6PPD-Q,Treatment,5,ug/L,3.4,ug/L,4,NA,LKT-ELS,96 h
+84,11D,LKT-ELS_6PPD-Q_96h,Lake trout,C3R5,6PPD-Q,Treatment,5,ug/L,3.4,ug/L,5,NA,LKT-ELS,96 h
+85,11E,LKT-ELS_6PPD-Q_96h,Lake trout,C4R1,6PPD-Q,Treatment,2.5,ug/L,1.3,ug/L,1,NA,LKT-ELS,96 h
+86,11F,LKT-ELS_6PPD-Q_96h,Lake trout,C4R3,6PPD-Q,Treatment,2.5,ug/L,1.3,ug/L,3,NA,LKT-ELS,96 h
+87,11G,LKT-ELS_6PPD-Q_96h,Lake trout,C4R4,6PPD-Q,Treatment,2.5,ug/L,1.3,ug/L,4,NA,LKT-ELS,96 h
+88,11H,LKT-ELS_6PPD-Q_96h,Lake trout,C4R5,6PPD-Q,Treatment,2.5,ug/L,1.3,ug/L,5,NA,LKT-ELS,96 h
+89,12A,LKT-ELS_6PPD-Q_96h,Lake trout,C5R1,6PPD-Q,Treatment,1.25,ug/L,0.58,ug/L,1,NA,LKT-ELS,96 h
+90,12B,LKT-ELS_6PPD-Q_96h,Lake trout,C5R2,6PPD-Q,Treatment,1.25,ug/L,0.58,ug/L,2,NA,LKT-ELS,96 h
+91,12C,LKT-ELS_6PPD-Q_96h,Lake trout,C5R4,6PPD-Q,Treatment,1.25,ug/L,0.58,ug/L,4,NA,LKT-ELS,96 h
+92,12D,LKT-ELS_6PPD-Q_96h,Lake trout,C5R5,6PPD-Q,Treatment,1.25,ug/L,0.58,ug/L,5,NA,LKT-ELS,96 h
+93,12E,LKT-ELS_6PPD-Q_96h,Lake trout,C6R1,6PPD-Q,Treatment,0.625,ug/L,0.22,ug/L,1,NA,LKT-ELS,96 h
+94,12F,LKT-ELS_6PPD-Q_96h,Lake trout,C6R2,6PPD-Q,Treatment,0.625,ug/L,0.22,ug/L,2,NA,LKT-ELS,96 h
+95,12G,LKT-ELS_6PPD-Q_96h,Lake trout,C6R3,6PPD-Q,Treatment,0.625,ug/L,0.22,ug/L,3,NA,LKT-ELS,96 h
+96,12H,LKT-ELS_6PPD-Q_96h,Lake trout,C6R5,6PPD-Q,Treatment,0.625,ug/L,0.22,ug/L,5,NA,LKT-ELS,96 h
