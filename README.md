@@ -2,7 +2,7 @@
 
 Code for:
 
-> da Silva F, Alcaraz AJ, Lin J, Roberts C, Borsa J, Hecker M. *Comparative evaluation of highly multiplexed 3′ RNA sequencing and conventional RNA-seq for quantitative hazard assessment in two salmonid species.* (submitted to ACS ES&T Toxicology)
+> da Silva F, Alcaraz AJ, Lin J, Roberts C, Borsa J, Hecker M. *Comparative evaluation of highly multiplexed 3′ RNA sequencing and conventional RNA-seq for quantitative hazard assessment in two salmonid species.* 
 
 Two early-life-stage exposure studies were sequenced with BRB-seq (3′ multiplexed RNA-seq) and with conventional full-length RNA-seq:
 
