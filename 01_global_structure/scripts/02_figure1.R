@@ -96,7 +96,7 @@ platform_labels <- c("BRBSeq" = "BRB-seq", "RNASeq" = "RNA-seq")
 detection_colors <- c(
   "Detected by both" = "#4D9221",
   "RNASeq only" = "#737373", 
-  "BRBSeq only" = "#D9D9D9" 
+  "BRBSeq only" = "#E08214"   # orange (was light grey #D9D9D9, too faint for a <1% segment)
 )
 detection_labels <- c(
   "Detected by both" = "Shared",
@@ -292,8 +292,14 @@ p_C <- ggplot(detection_species_summary, aes(x = mean_proportion, y = species, f
     aes(x = label_position, y = species, label = percent(mean_proportion, accuracy = 0.1)),
     inherit.aes = FALSE, color = "white", fontface = "bold", size = 3
   ) +
+  # BRB-seq-only share (<1%, too narrow for a label inside the bar): printed just past the bar end
+  geom_text(
+    data = filter(detection_species_summary, detection_status == "BRBSeq only"),
+    aes(x = 1.01, y = species, label = percent(mean_proportion, accuracy = 0.1)),
+    inherit.aes = FALSE, color = "#E08214", fontface = "bold", size = 3, hjust = 0
+  ) +
   scale_fill_manual(values = detection_colors, labels = detection_labels, drop = FALSE) +
-  scale_x_continuous(breaks = seq(0, 1, 0.25), labels = label_percent(), expand = expansion(mult = c(0, 0.01))) +
+  scale_x_continuous(breaks = seq(0, 1, 0.25), labels = label_percent(), expand = expansion(mult = c(0, 0.09))) +
   scale_y_discrete(limits = rev(species_levels)) +
   labs(title = "Gene-detection overlap", x = "Genes detected by either platform (%)", y = NULL, fill = NULL) +
   guides(fill = guide_legend(order = 2, nrow = 1)) +

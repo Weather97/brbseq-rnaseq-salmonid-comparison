@@ -30,3 +30,5 @@ Rscript scripts/02_figure1.R
 ## Packages
 
 tidyverse, patchwork, DESeq2, SummarizedExperiment, vegan, permute, ggrepel, scales, knitr.
+
+Figure 1C: the BRB-seq-only colour was changed from light grey to orange, and its percentage is printed at the end of each bar, so the small (<1%) BRB-seq-only share is visible (requested in co-author review). No values changed.
